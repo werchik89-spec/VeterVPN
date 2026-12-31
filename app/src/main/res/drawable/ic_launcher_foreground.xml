@@ -12,15 +12,15 @@
     <!-- Lock icon -->
     <rect
         android:fillColor="#FFFFFF"
-        android:x="42"
-        android:y="45"
-        android:width="24"
-        android:height="20"/>
+        android:x="42dp"
+        android:y="45dp"
+        android:width="24dp"
+        android:height="20dp"/>
     
     <path
         android:fillColor="#FFFFFF"
         android:strokeColor="#FFFFFF"
-        android:strokeWidth="3"
+        android:strokeWidth="3dp"
         android:pathData="M46,45 L46,38 Q46,32 54,32 Q62,32 62,38 L62,45"/>
     
     <!-- Key hole -->
