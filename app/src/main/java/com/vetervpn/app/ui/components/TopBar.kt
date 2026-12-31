@@ -1,5 +1,6 @@
 package com.vetervpn.app.ui.components
 
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Row
@@ -90,7 +91,7 @@ fun VeterTopBar(
     }
 }
 
-private fun androidx.compose.foundation.CanvasDrawScope.drawShield() {
+private fun androidx.compose.ui.graphics.drawscope.DrawScope.drawShield() {
     val path = androidx.compose.ui.graphics.Path().apply {
         moveTo(size.width * 0.5f, size.height * 0.1f)
         lineTo(size.width * 0.9f, size.height * 0.3f)

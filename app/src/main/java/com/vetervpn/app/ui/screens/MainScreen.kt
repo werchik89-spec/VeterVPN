@@ -23,7 +23,7 @@ import com.vetervpn.app.ui.components.InfoCard
 import com.vetervpn.app.ui.components.PowerButton
 import com.vetervpn.app.ui.components.SantaHat
 import com.vetervpn.app.ui.components.StatusIndicator
-import com.vetervpn.app.ui.components.TopBar
+import com.vetervpn.app.ui.components.VeterTopBar
 import com.vetervpn.app.ui.components.WinterBackground
 import com.vetervpn.app.ui.theme.White
 import com.vetervpn.app.viewmodel.MainViewModel
@@ -44,7 +44,7 @@ fun MainScreen(
                 .fillMaxSize()
                 .padding(16.dp)
         ) {
-            TopBar(
+            VeterTopBar(
                 onMenuClick = onMenuClick,
                 onSettingsClick = onSettingsClick
             )

@@ -142,7 +142,8 @@ fun SettingsScreen(
                         colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
                             focusedBorderColor = NeonBlue,
                             unfocusedBorderColor = Color.Gray,
-                            textColor = White
+                            focusedTextColor = White,
+                            unfocusedTextColor = White
                         )
                     )
                 }

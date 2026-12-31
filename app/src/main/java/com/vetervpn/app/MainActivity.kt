@@ -6,6 +6,7 @@ import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.DrawerValue
 import androidx.compose.material3.ModalDrawerSheet
@@ -77,21 +78,21 @@ fun VeterApp(
                     leadingContent = {
                         androidx.compose.material.icons.Icons.Outlined.Info
                     },
-                    modifier = androidx.compose.foundation.layout.clickable { }
+                    modifier = Modifier.clickable { }
                 )
                 androidx.compose.material3.ListItem(
                     headlineText = { androidx.compose.material3.Text("Логи") },
                     leadingContent = {
                         androidx.compose.material.icons.Icons.Outlined.Description
                     },
-                    modifier = androidx.compose.foundation.layout.clickable { }
+                    modifier = Modifier.clickable { }
                 )
                 androidx.compose.material3.ListItem(
                     headlineText = { androidx.compose.material3.Text("Выбор приложений") },
                     leadingContent = {
                         androidx.compose.material.icons.Icons.Outlined.Apps
                     },
-                    modifier = androidx.compose.foundation.layout.clickable { }
+                    modifier = Modifier.clickable { }
                 )
             }
         }
