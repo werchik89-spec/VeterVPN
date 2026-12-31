@@ -20,7 +20,7 @@
     <path
         android:fillColor="#FFFFFF"
         android:strokeColor="#FFFFFF"
-        android:strokeWidth="3dp"
+        android:strokeWidth="3"
         android:pathData="M46,45 L46,38 Q46,32 54,32 Q62,32 62,38 L62,45"/>
     
     <!-- Key hole -->
