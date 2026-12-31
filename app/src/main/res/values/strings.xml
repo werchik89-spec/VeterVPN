@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Veter VPN</string>
+    <string name="status_disconnected">Статус: Выключен</string>
+    <string name="status_connected">Статус: Подключен</string>
+    <string name="connect_button">Нажмите, чтобы включить VPN</string>
+    <string name="disconnect_button">Нажмите, чтобы отключить VPN</string>
+    <string name="your_region">Ваш регион</string>
+    <string name="ip_address">IP-адрес</string>
+    <string name="unknown">Неизвестно</string>
+    <string name="connection_secure">Ваше соединение защищено и анонимно</string>
+    <string name="connection_not_secure">Трафик не защищен</string>
+    <string name="menu_about">О приложении</string>
+    <string name="menu_logs">Логи</string>
+    <string name="menu_split_tunneling">Выбор приложений</string>
+    <string name="settings_title">Настройки</string>
+    <string name="dpi_presets">Пресеты DPI</string>
+    <string name="dns_settings">DNS</string>
+    <string name="autostart">Автозапуск</string>
+    <string name="vpn_permission_required">Требуется разрешение VPN</string>
+    <string name="local_dpi">Локальный DPI</string>
+</resources>

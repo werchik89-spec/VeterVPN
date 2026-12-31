@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_start">#070D1F</color>
+    <color name="background_end">#0F1E45</color>
+    <color name="neon_blue">#00D4FF</color>
+    <color name="neon_green">#00FF88</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_background">#1A2540</color>
+    <color name="status_off">#6B7280</color>
+    <color name="status_on">#00FF88</color>
+    <color name="santa_red">#E53935</color>
+    <color name="santa_white">#FFFFFF</color>
+</resources>
