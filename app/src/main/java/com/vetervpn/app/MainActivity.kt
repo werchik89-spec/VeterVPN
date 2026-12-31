@@ -8,6 +8,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.DrawerValue
 import androidx.compose.material3.ModalDrawerSheet
 import androidx.compose.material3.ModalNavigationDrawer
@@ -19,6 +20,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -73,26 +75,26 @@ fun VeterApp(
         drawerContent = {
             ModalDrawerSheet {
                 // Drawer menu items
-                androidx.compose.material3.ListItem(
-                    headlineText = { androidx.compose.material3.Text("О приложении") },
-                    leadingContent = {
-                        androidx.compose.material.icons.Icons.Outlined.Info
-                    },
-                    modifier = Modifier.clickable { }
+                androidx.compose.material3.Text(
+                    text = "О приложении",
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable { }
+                        .padding(16.dp)
                 )
-                androidx.compose.material3.ListItem(
-                    headlineText = { androidx.compose.material3.Text("Логи") },
-                    leadingContent = {
-                        androidx.compose.material.icons.Icons.Outlined.Description
-                    },
-                    modifier = Modifier.clickable { }
+                androidx.compose.material3.Text(
+                    text = "Логи",
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable { }
+                        .padding(16.dp)
                 )
-                androidx.compose.material3.ListItem(
-                    headlineText = { androidx.compose.material3.Text("Выбор приложений") },
-                    leadingContent = {
-                        androidx.compose.material.icons.Icons.Outlined.Apps
-                    },
-                    modifier = Modifier.clickable { }
+                androidx.compose.material3.Text(
+                    text = "Выбор приложений",
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable { }
+                        .padding(16.dp)
                 )
             }
         }
