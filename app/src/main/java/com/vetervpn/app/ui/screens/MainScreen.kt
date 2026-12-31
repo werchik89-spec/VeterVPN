@@ -42,62 +42,67 @@ fun MainScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(16.dp)
+                .padding(16.dp),
+            verticalArrangement = Arrangement.SpaceBetween
         ) {
-            VeterTopBar(
-                onMenuClick = onMenuClick,
-                onSettingsClick = onSettingsClick
-            )
-            
-            Spacer(modifier = Modifier.height(24.dp))
-            
-            StatusIndicator(
-                isConnected = isConnected,
-                modifier = Modifier.align(Alignment.CenterHorizontally)
-            )
-            
-            Spacer(modifier = Modifier.height(48.dp))
-            
-            // Power button with Santa hat
-            Box(
-                modifier = Modifier.align(Alignment.CenterHorizontally)
-            ) {
-                SantaHat(
-                    modifier = Modifier.align(
-                        androidx.compose.ui.Alignment.TopCenter
-                    )
+            // Top section
+            Column {
+                VeterTopBar(
+                    onMenuClick = onMenuClick,
+                    onSettingsClick = onSettingsClick
                 )
-                Spacer(modifier = Modifier.height(30.dp))
-                PowerButton(
+                
+                Spacer(modifier = Modifier.height(32.dp))
+                
+                StatusIndicator(
                     isConnected = isConnected,
-                    onClick = { viewModel.toggleVpn() },
-                    modifier = Modifier.padding(top = 20.dp)
+                    modifier = Modifier.align(Alignment.CenterHorizontally)
                 )
             }
             
-            Spacer(modifier = Modifier.height(24.dp))
-            
-            Text(
-                text = if (isConnected) "Нажмите, чтобы отключить VPN" else "Нажмите, чтобы включить VPN",
-                color = White,
-                fontSize = 16.sp,
-                fontWeight = FontWeight.Medium,
-                textAlign = TextAlign.Center,
+            // Center section - Power button
+            Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 32.dp)
-            )
+                    .weight(1f),
+                contentAlignment = Alignment.Center
+            ) {
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Box {
+                        SantaHat(
+                            modifier = Modifier.align(
+                                androidx.compose.ui.Alignment.TopCenter
+                            )
+                        )
+                        PowerButton(
+                            isConnected = isConnected,
+                            onClick = { viewModel.toggleVpn() },
+                            modifier = Modifier.padding(top = 30.dp)
+                        )
+                    }
+                    
+                    Spacer(modifier = Modifier.height(24.dp))
+                    
+                    Text(
+                        text = if (isConnected) "Нажмите, чтобы отключить VPN" else "Нажмите, чтобы включить VPN",
+                        color = White,
+                        fontSize = 16.sp,
+                        fontWeight = FontWeight.Medium,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 32.dp)
+                    )
+                }
+            }
             
-            Spacer(modifier = Modifier.weight(1f))
-            
+            // Bottom section - Info card
             InfoCard(
                 region = region,
                 ipAddress = ipAddress,
                 isSecure = isConnected,
                 modifier = Modifier.fillMaxWidth()
             )
-            
-            Spacer(modifier = Modifier.height(24.dp))
         }
     }
 }
